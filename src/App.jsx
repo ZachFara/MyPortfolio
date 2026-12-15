@@ -3,6 +3,7 @@ import './App.css';
 // Legacy HTML5UP override stylesheets removed — the design system in
 // styles/theme-dark.css now owns the cascade.
 import Layout from './components/Layout';
+import PageViews from './components/PageViews';
 
 // Pages
 import Home from './pages/Home';
@@ -16,6 +17,7 @@ import WhyDoWeNeedAgents from './pages/BlogPosts/WhyDoWeNeedAgents';
 export function AppContent() {
   return (
     <Layout>
+      <PageViews />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/work" element={<Work />} />
