@@ -88,4 +88,9 @@ JSON strings. They are never evaluated or rendered as HTML.
 ## Out of scope
 
 The site has no backend, no user accounts, no analytics, no CMS, and no runtime network calls
-beyond static assets and web fonts.
+beyond static assets, web fonts, and the giscus comments embed on blog posts.
+
+## Comments
+
+Blog posts end with `PostComments`, which embeds giscus: comments and reactions stored as GitHub
+Discussions in this repo, one discussion per post pathname, plus an email link. See ADR 0007.
