@@ -143,6 +143,22 @@ const WORK = [
       demo: null,
     },
   },
+  {
+    num: '08',
+    cat: 'Developer Tools',
+    title: 'cost-lens',
+    desc: 'A Claude Code mod that shows where tokens and dollars go, warns before a message rebuilds a cold prompt cache, and recommends the model that fits each prompt.',
+    tech: 'TypeScript · Claude Code Plugin · LLM Cost Analytics',
+    lang: 'TypeScript',
+    repo: 'ZachFara/cost-lens',
+    image: 'images/cost-lens.png',
+    links: {
+      github: 'https://github.com/ZachFara/cost-lens',
+      paper: null,
+      blog: null,
+      demo: null,
+    },
+  },
 ];
 
 export default WORK;
