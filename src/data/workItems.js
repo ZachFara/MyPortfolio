@@ -159,6 +159,22 @@ const WORK = [
       demo: null,
     },
   },
+  {
+    num: '09',
+    cat: 'Machine Learning',
+    title: 'orbital-gym',
+    desc: 'A Gymnasium environment where a two-stage rocket learns to reach orbit, plus missions to return, land on a moon and fly to a Mars-like planet. A PPO policy lands on the moon site 16 of 16 times from orbit.',
+    tech: 'Python · Gymnasium · PPO · Orbital Mechanics',
+    lang: 'Python',
+    repo: 'ZachFara/orbital_ai_gym',
+    image: 'images/orbital-gym.png',
+    links: {
+      github: 'https://github.com/ZachFara/orbital_ai_gym',
+      paper: null,
+      blog: null,
+      demo: null,
+    },
+  },
 ];
 
 export default WORK;
