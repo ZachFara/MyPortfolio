@@ -480,6 +480,35 @@ const CurriculumVitae = () => {
                       Git/GitHub, vibe coding, and Model Context Protocol.
                     </li>
                   </ul>
+                  <p>
+                    <span className="label">Slides (PDF)</span>:{' '}
+                    <a
+                      className="link"
+                      href="teaching/git-and-github.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Git &amp; GitHub
+                    </a>
+                    ,{' '}
+                    <a
+                      className="link"
+                      href="teaching/vibe-coding.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Vibe Coding
+                    </a>
+                    ,{' '}
+                    <a
+                      className="link"
+                      href="teaching/project-management-with-linear.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Project Management with Linear
+                    </a>
+                  </p>
                 </div>
               </div>
             </div>
