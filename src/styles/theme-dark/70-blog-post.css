@@ -157,3 +157,21 @@
   border-radius: 3px !important;
   border: 0 !important;
 }
+
+/* Comments (giscus) at the end of a post */
+.blog-post .post-comments {
+  margin-top: var(--s-8);
+  padding-top: var(--s-8);
+  border-top: 1px solid var(--line);
+}
+.post-comments__note {
+  color: var(--fg-3);
+  font-size: var(--fs-sm);
+  margin: var(--s-3) 0 var(--s-6);
+}
+.post-comments__note a {
+  color: var(--accent-2);
+}
+.post-comments__thread {
+  min-height: 8rem;
+}

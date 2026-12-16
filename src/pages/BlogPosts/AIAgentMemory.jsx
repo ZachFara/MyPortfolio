@@ -2,6 +2,7 @@ import { Helmet } from 'react-helmet';
 import { Link } from 'react-router-dom';
 import CodeBlock from '../../components/CodeBlock';
 import BlogTOC from '../../components/BlogTOC';
+import PostComments from '../../components/PostComments';
 
 const SECTIONS = [
   { id: 'structure', label: 'How to Structure Memory' },
@@ -283,6 +284,7 @@ response = await agent.run(user_msg, memory=memory)
               </Link>
             </div>
           </div>
+          <PostComments />
         </article>
 
         <BlogTOC sections={SECTIONS} />

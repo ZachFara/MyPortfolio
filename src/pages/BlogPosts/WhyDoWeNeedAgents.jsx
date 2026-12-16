@@ -1,5 +1,6 @@
 import { Helmet } from 'react-helmet';
 import BlogTOC from '../../components/BlogTOC';
+import PostComments from '../../components/PostComments';
 
 const SECTIONS = [
   { id: 'what-is-an-agent', label: 'What Is an AI Agent?' },
@@ -298,6 +299,7 @@ const WhyDoWeNeedAgents = () => {
               </p>
             </div>
           </div>
+          <PostComments />
         </article>
 
         <BlogTOC sections={SECTIONS} />

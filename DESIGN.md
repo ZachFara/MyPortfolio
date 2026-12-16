@@ -88,7 +88,7 @@ JSON strings. They are never evaluated or rendered as HTML.
 ## Out of scope
 
 The site has no backend, no user accounts, no CMS, and no runtime network calls beyond static
-assets, web fonts, and GoatCounter page-view counting (see below).
+assets, web fonts, GoatCounter page-view counting, and the giscus comments embed on blog posts.
 
 ## Analytics
 
@@ -96,3 +96,8 @@ Page views are counted by GoatCounter (hosted, site code `zachfara`), which sets
 stores no personal data, so the site needs no consent banner. `count.js` in `index.html` counts
 the first page load, and `src/components/PageViews.jsx` counts each client-side route change.
 GoatCounter ignores `localhost`, so development visits are not counted. See ADR 0006.
+
+## Comments
+
+Blog posts end with `PostComments`, which embeds giscus: comments and reactions stored as GitHub
+Discussions in this repo, one discussion per post pathname, plus an email link. See ADR 0007.
