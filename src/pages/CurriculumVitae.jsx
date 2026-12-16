@@ -485,47 +485,6 @@ const CurriculumVitae = () => {
             </div>
           </div>
 
-          <div className="section education">
-            <h2 className="section-title">Education</h2>
-
-            <div className="education-item">
-              <p className="date-range">2023 – 2024</p>
-              <h3 className="education-title">Master of Science, Applied Data Science</h3>
-              <p>
-                <span className="label">University</span>: University of Chicago
-              </p>
-              <ul className="education-description">
-                <li>
-                  Coursework: Machine Learning, Natural Language Processing and Cognitive Computing,
-                  Time Series Analysis and Forecasting, MLOps, Data Engineering, Data Mining, Supply
-                  Chain Optimization, Linear and Non-Linear Modeling, Statistics, Linear Algebra.
-                </li>
-                <li>
-                  Thesis: Autonomous drone search using multimodal computer vision and large
-                  language models for zero-shot, open-vocabulary object identification (SkySearch).
-                </li>
-              </ul>
-            </div>
-
-            <div className="education-item">
-              <p className="date-range">2019 – 2023</p>
-              <h3 className="education-title">
-                Bachelor of Science, Mathematics and Computer Science
-              </h3>
-              <p>
-                <span className="label">University</span>: Marquette University
-              </p>
-              <ul className="education-description">
-                <li>
-                  Coursework: Calculus I–III, Linear Algebra, Real Analysis, Differential Equations,
-                  Probability and Statistics, Numerical Methods, Discrete Mathematics, Data
-                  Structures and Algorithms, Data Mining, Fundamentals of Artificial Intelligence,
-                  Database Systems, Software Engineering.
-                </li>
-              </ul>
-            </div>
-          </div>
-
           <div className="section projects">
             <h2 className="section-title">Selected Projects</h2>
 
@@ -670,6 +629,47 @@ const CurriculumVitae = () => {
               <dt>Dev Tools</dt>
               <dd>Git/GitHub, Docker, Weights &amp; Biases, Streamlit, Dev Containers, pytest</dd>
             </dl>
+          </div>
+
+          <div className="section education">
+            <h2 className="section-title">Education</h2>
+
+            <div className="education-item">
+              <p className="date-range">2023 – 2024</p>
+              <h3 className="education-title">Master of Science, Applied Data Science</h3>
+              <p>
+                <span className="label">University</span>: University of Chicago
+              </p>
+              <ul className="education-description">
+                <li>
+                  Coursework: Machine Learning, Natural Language Processing and Cognitive Computing,
+                  Time Series Analysis and Forecasting, MLOps, Data Engineering, Data Mining, Supply
+                  Chain Optimization, Linear and Non-Linear Modeling, Statistics, Linear Algebra.
+                </li>
+                <li>
+                  Thesis: Autonomous drone search using multimodal computer vision and large
+                  language models for zero-shot, open-vocabulary object identification (SkySearch).
+                </li>
+              </ul>
+            </div>
+
+            <div className="education-item">
+              <p className="date-range">2019 – 2023</p>
+              <h3 className="education-title">
+                Bachelor of Science, Mathematics and Computer Science
+              </h3>
+              <p>
+                <span className="label">University</span>: Marquette University
+              </p>
+              <ul className="education-description">
+                <li>
+                  Coursework: Calculus I–III, Linear Algebra, Real Analysis, Differential Equations,
+                  Probability and Statistics, Numerical Methods, Discrete Mathematics, Data
+                  Structures and Algorithms, Data Mining, Fundamentals of Artificial Intelligence,
+                  Database Systems, Software Engineering.
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
       </section>
