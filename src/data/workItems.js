@@ -34,7 +34,7 @@ const WORK = [
     image: 'images/skysearch-local.png',
     links: {
       github: 'https://github.com/ZachFara/SkySearch',
-      paper: null,
+      paper: 'https://github.com/ZachFara/skysearch-paper/releases/latest/download/skysearch.pdf',
       blog: null,
       demo: null,
     },

@@ -505,6 +505,17 @@ const CurriculumVitae = () => {
                       ZachFara/SkySearch
                     </a>
                   </p>
+                  <p>
+                    <span className="label">Paper</span>:{' '}
+                    <a
+                      className="link"
+                      href="https://github.com/ZachFara/skysearch-paper/releases/latest/download/skysearch.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Preprint (PDF)
+                    </a>
+                  </p>
                   <ul className="education-description">
                     <li>
                       Multimodal LLM system for autonomous drone search that handles open-vocabulary
