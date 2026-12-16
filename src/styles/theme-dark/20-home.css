@@ -91,14 +91,17 @@
   width: 100%;
   height: 100%;
   margin: 0;
+  overflow: hidden; /* keeps the hover zoom inside the frame */
 }
 .hero__portrait img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center 12%;
-  filter: grayscale(1) contrast(1.08) brightness(0.82);
-  transition: filter 0.5s var(--ease);
+  filter: saturate(0.8) brightness(0.74) contrast(1.06);
+  transition:
+    filter 0.5s var(--ease),
+    transform 0.6s var(--ease);
 }
 .hero__portrait::before {
   /* left hairline seam */
@@ -123,7 +126,9 @@
     linear-gradient(to right, var(--bg) 0%, transparent 22%);
 }
 .hero__portrait:hover img {
-  filter: grayscale(0) contrast(1) brightness(1);
+  /* subtle emphasis on hover; the photo stays in color at rest */
+  filter: saturate(0.95) brightness(0.86) contrast(1.06);
+  transform: scale(1.02);
 }
 .hero__cap {
   position: absolute;
